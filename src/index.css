@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+
+.perspective {
+  perspective: 1000px;
+}
+
+
+.hover-effect {
+  transform-style: preserve-3d;
+  transition: transform 0.3s ease;
+}
+
+.hover-effect:hover {
+   transform: rotateY(26deg) rotateX(25deg) scale(1.05) translateY(-5px);
+}
